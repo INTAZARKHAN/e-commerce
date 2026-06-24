@@ -7,11 +7,11 @@ export type Product = {
   name: string;
   price: number;
 
-  image: string;     // single image (existing)
-  images?: string[]; // ✅ add this (optional array)
+  image?: string;    // optional
+  images?: string[]; // optional
 
   category?: string;
-  sku: string;
+  sku?: string;      // optional
 };
 
 export type CartItem = {

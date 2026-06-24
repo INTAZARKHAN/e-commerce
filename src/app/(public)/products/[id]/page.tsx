@@ -55,13 +55,13 @@ export default function ProductPage() {
   const inWishlist = isInWishlist(product.id);
 
   const handleAddToCart = () => {
-    addItem(product, quantity);
-    setAddedToCart(true);
-    setTimeout(() => setAddedToCart(false), 2000);
-  };
+  addItem(product);
+  setAddedToCart(true);
+  setTimeout(() => setAddedToCart(false), 2000);
+};
 
   const handleBuyNow = () => {
-    addItem(product, quantity);
+    addItem(product);
     router.push('/checkout');
   };
 
