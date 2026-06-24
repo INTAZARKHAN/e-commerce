@@ -51,7 +51,7 @@ export function CartDrawer() {
                   >
                     <div className="flex gap-4">
                       <img
-                          src={item.product.image[0]}
+                          src={item.product.image || '/placeholder.png'}
                         alt={item.product.name}
                         className="h-20 w-20 rounded-md object-cover"
                       />

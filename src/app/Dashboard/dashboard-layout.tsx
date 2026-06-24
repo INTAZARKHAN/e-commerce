@@ -1,6 +1,6 @@
 import { DashboardLayout } from '@/components/dashboard/dashboard-layout';    
-import { Navbar } from '@/components/shared/navbar';
-import { Footer } from '@/components/shared/footer';
+import  Navbar  from '@/components/shared/navbar';
+import  Footer  from '@/components/shared/footer';
 
 export default function DashLayout({
   children,
